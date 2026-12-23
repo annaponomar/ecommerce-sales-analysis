@@ -1,3 +1,4 @@
+# E-Commerce Sales Analysis 
 ## Business Problem
 E-commerce teams often track top-line revenue and traffic separately, making it hard to see which markets, product categories, acquisition channels, and user segments actually drive profitable growth. Without auditing session-to-order data and validating differences statistically, decisions about marketing budgets, catalog focus, and retention (such as email verification or newsletter opt-outs) risk relying on noise or intuition.
 
